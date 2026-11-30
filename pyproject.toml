@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "buntingfold"
+version = "1.0.0"
+description = "Flag bunting length calculator, fabric yardage estimate, and grommet checklist"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+buntingfold = "buntingfold:main"
+
+[tool.setuptools]
+py-modules = ["buntingfold"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
